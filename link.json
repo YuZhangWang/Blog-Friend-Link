@@ -5,6 +5,78 @@
         "link_list": 
         [       
             {
+                "name": "土木坛子",
+                "link": "https://tumutanzi.com/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-tumutanzi.png",
+                "descr": "二十年独立博客，记录技术、投资与生活。"
+            },
+            {
+                "name": "Marc van der Chijs’ Shanghaied Weblog",
+                "link": "https://www.marc.cn/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-marc.png",
+                "descr": "荷兰人，投资人，信仰比特币。曾在中国生活过，域名是.cn，爱人是中国人，博文平易近人。"
+            },
+            {
+                "name": "木遥的窗子",
+                "link": "https://blog.farmostwood.net/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-muyao.png",
+                "descr": "在美国工作的中国人"
+            },
+            {
+                "name": "卢昌海个人主页",
+                "link": "https://www.changhai.org/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-luchanghai.png",
+                "descr": "物理学博士，经常给《科学画报》供稿。"
+            },
+            {
+                "name": "马光个人网站",
+                "link": "https://www.maguang.net/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-maguang.png",
+                "descr": "比利时根特大学历史学博士，澳门理工大学历史学教授。"
+            },
+            {
+                "name": "Derek Sivers",
+                "link": "https://sive.rs/blog",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-sivers.png",
+                "descr": "Entrepreneur, programmer, avid student of life. I make useful things, and share what I learn."
+            },
+            {
+                "name": "Steve Losh",
+                "link": "https://stevelosh.com/blog/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-stevelosh.png",
+                "descr": "a programmer, photographer, dancer & bassist from Rochester, New York."
+            },
+            {
+                "name": "佐仔志",
+                "link": "https://www.jinbo123.com/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-zuozizhi.png",
+                "descr": "I try to make it simple!"
+            },
+            {
+                "name": "弈兰居",
+                "link": "https://yilanju.com/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-yilanju.png",
+                "descr": "观察、思考、记录"
+            },
+            {
+                "name": "落园",
+                "link": "https://www.loyhome.com/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-luoyuan.png",
+                "descr": "专注经济视角下的互联网"
+            },
+            {
+                "name": "谢益辉",
+                "link": "https://yihui.org/cn/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-xieyihui.png",
+                "descr": "谢益辉博士的日志"
+            },
+            {
+                "name": "郝鸿涛",
+                "link": "https://hongtaoh.com/cn/blog/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-haohongtao.png",
+                "descr": "郝鸿涛博士的个人主页"
+            },
+            {
                 "name": "TIMTian",
                 "link": "https://blog.csdn.net/qq_41938259",
                 "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02/2022/04/18/20220418174329636.jpg",
