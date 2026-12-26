@@ -5,6 +5,42 @@
         "link_list": 
         [       
             {
+                "name": "袁凡",
+                "link": "https://yuanfan.rbind.io/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend2-yuanfan.png",
+                "descr": "爱阅读与写作的 earfanfan，也记录用 R 做的项目与生活。"
+            },
+            {
+                "name": "王云子",
+                "link": "https://wangyunzi.com/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend2-wangyunzi.png",
+                "descr": "此行山高路远，我只剩口袋玫瑰一片。"
+            },
+            {
+                "name": "逄金吉",
+                "link": "https://jinjipang.com/cn/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend2-pangjinji.png",
+                "descr": "波士顿生物科技行业的学习者，爱艺术、运动，也爱学习一切有趣的事。"
+            },
+            {
+                "name": "于淼",
+                "link": "https://yufree.cn/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend2-yumiao.png",
+                "descr": "中科院生态环境研究中心研究者，关注环境化学、数据分析与暴露组学。"
+            },
+            {
+                "name": "吴诗涛",
+                "link": "https://shitao5.org/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend2-wushitao.png",
+                "descr": "现居杭州，从数据分析师转岗总经理助理，喜欢捣鼓电脑、UseR 与阅读。"
+            },
+            {
+                "name": "黄湘云",
+                "link": "https://xiangyun.rbind.io/",
+                "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend2-huangxiangyun.png",
+                "descr": "用 R 写作的数据科学博主，关注统计图形、数据可视化与可重复性研究。"
+            },
+            {
                 "name": "土木坛子",
                 "link": "https://tumutanzi.com/",
                 "avatar": "https://gcore.jsdelivr.net/gh/YuZhangWang/Creative-pictures02@master/img/20261227-friend-tumutanzi.png",
